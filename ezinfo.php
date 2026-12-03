@@ -32,6 +32,7 @@ class simplelesscssInfo
 
         return array( 'Name'      => '<a href="http://projects.ez.no/ezjscore">Simple LESS CSS</a> extension',
                       'Version'   => '0.1',
+                      'Official status'   => 'Community Project',
                       'Copyright' =>  $copyrightString,
                       'License'   => 'MIT LICENSE and GPL VERSION 3',
                       'Includes the following third-party software' => array( 'Name' => 'lessphp',
